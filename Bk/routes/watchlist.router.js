@@ -7,6 +7,7 @@ const auth = require("../middleware/auth.middleware");
 router.use(auth);
 
 router.post("/add", watchlistController.addToWatchlist);
+router.post("/share", watchlistController.shareMedia);
 router.get("/:userId", watchlistController.getWatchlist);
 router.delete("/remove/:id", watchlistController.removeFromWatchlist);
 router.put("/update-status/:id", watchlistController.updateStatus);

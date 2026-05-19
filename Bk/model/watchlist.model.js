@@ -13,6 +13,8 @@ var WatchlistSchema = mongoose.Schema({
     enum: ["Plan to Watch", "Currently Watching", "Completed"], 
     default: "Plan to Watch" 
   },
+  suggestedBy: { type: mongoose.Schema.Types.ObjectId, ref: "User" },
+  isSuggestion: { type: Boolean, default: false },
   timeStamp: { type: Date, default: Date.now },
 });
 

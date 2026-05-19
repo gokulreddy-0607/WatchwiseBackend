@@ -21,8 +21,7 @@ const connectDB = require("./db");
 // 1. CORS MUST BE FIRST (to ensure headers are present even on errors)
 const allowedOrigins = [
   'https://watchwisefrontend.onrender.com',
-  'http://localhost:5173',
-  'http://localhost:3000'
+  'http://localhost:5173'
 ];
 
 app.use(cors({
